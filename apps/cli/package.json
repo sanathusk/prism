@@ -1,0 +1,21 @@
+{
+	"name": "@prism/cli",
+	"version": "1.0.0",
+	"type": "module",
+	"main": "src/index.ts",
+	"bin": {
+		"prism": "src/index.ts"
+	},
+	"scripts": {
+		"start": "bun run src/index.ts"
+	},
+	"dependencies": {
+		"@prism/config": "workspace:*",
+		"@prism/core": "workspace:*",
+		"@prism/logger": "workspace:*",
+		"commander": "^15.0.0"
+	},
+	"devDependencies": {
+		"@types/bun": "latest"
+	}
+}
