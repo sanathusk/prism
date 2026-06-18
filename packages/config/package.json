@@ -1,0 +1,16 @@
+{
+	"name": "@prism/config",
+	"version": "1.0.0",
+	"type": "module",
+	"main": "src/index.ts",
+	"scripts": {
+		"test": "bun test"
+	},
+	"dependencies": {
+		"@prism/logger": "workspace:*",
+		"zod": "^4.4.3"
+	},
+	"devDependencies": {
+		"@types/bun": "latest"
+	}
+}
